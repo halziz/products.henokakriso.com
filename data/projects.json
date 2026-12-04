@@ -1,0 +1,64 @@
+{
+  "updated": "2026-12-04",
+  "note": "Principal projects are hosted on the main portfolio. They are not presented as released products.",
+  "projects": [
+    {
+      "id": "edunex",
+      "name": "Edunex",
+      "category": "Education Technology",
+      "status": "Built Project",
+      "summary": "A student and AI education platform designed to make digital learning more accessible, including local deployment concepts.",
+      "technologies": [
+        "C",
+        "PHP",
+        "MySQL",
+        "Ollama"
+      ],
+      "url": "https://henokakriso.com/projects/edunex.html",
+      "image": "assets/images/projects/edunex.webp"
+    },
+    {
+      "id": "ozayn",
+      "name": "Ozayn",
+      "category": "Intelligent Systems",
+      "status": "Active Development",
+      "summary": "An intelligent systems initiative exploring a cross-platform runtime, computer vision, language processing and interaction.",
+      "technologies": [
+        "C",
+        "C++",
+        "OpenCV",
+        "YOLO"
+      ],
+      "url": "https://henokakriso.com/projects/ozayn.html",
+      "image": "assets/images/projects/ozayn.webp"
+    },
+    {
+      "id": "kidane",
+      "name": "Kidane",
+      "category": "Robotics",
+      "status": "Research & Development",
+      "summary": "An engineering initiative exploring compact intelligent drone systems, embedded control, sensors and robotics.",
+      "technologies": [
+        "Embedded C",
+        "Sensors",
+        "Wireless"
+      ],
+      "url": "https://henokakriso.com/projects/kidane.html",
+      "image": "assets/images/projects/kidane.webp"
+    },
+    {
+      "id": "bilen",
+      "name": "Bilen",
+      "category": "Cybersecurity",
+      "status": "Research & Development",
+      "summary": "A defensive security initiative focused on suspicious system and network activity, monitoring and threat visibility.",
+      "technologies": [
+        "Network monitoring",
+        "Threat detection",
+        "Security research"
+      ],
+      "url": "https://henokakriso.com/projects/bilen.html",
+      "image": "assets/images/projects/bilen.webp"
+    }
+  ]
+}

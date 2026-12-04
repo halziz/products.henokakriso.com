@@ -1,0 +1,11 @@
+{
+  "updated": "2026-11-30",
+  "categories": [
+    {"id": "ai-tools", "label": "AI Tools", "description": "Local and applied AI software.", "count": 0},
+    {"id": "embedded", "label": "Embedded", "description": "Firmware, devices and hardware tools.", "count": 0},
+    {"id": "education", "label": "Education", "description": "Learning platforms and classroom software.", "count": 0},
+    {"id": "security", "label": "Security", "description": "Defensive monitoring and analysis tools.", "count": 0},
+    {"id": "developer-tools", "label": "Developer Tools", "description": "Utilities for building and maintaining systems.", "count": 0},
+    {"id": "research-software", "label": "Research Software", "description": "Experimental tools and reference implementations.", "count": 0}
+  ]
+}
